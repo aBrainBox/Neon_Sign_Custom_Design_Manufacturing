@@ -32,6 +32,16 @@ body.light-mode .btn-secondary:hover {
   background: rgba(0, 0, 0, 0.05);
 }
 
+body.light-mode .btn-icon {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+body.light-mode .btn-icon:hover {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #fff;
+}
+
 body.light-mode .auth-card {
   background: rgba(255, 255, 255, 0.9);
 }
